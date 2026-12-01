@@ -150,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/akshitamishraa/leetcode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/akshitamishraa/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0013-roman-to-integer](https://github.com/akshitamishraa/leetcode/tree/master/0013-roman-to-integer) |
 | [0141-linked-list-cycle](https://github.com/akshitamishraa/leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/akshitamishraa/leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/akshitamishraa/leetcode/tree/master/0160-intersection-of-two-linked-lists) |
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/akshitamishraa/leetcode/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/akshitamishraa/leetcode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/akshitamishraa/leetcode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/akshitamishraa/leetcode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/akshitamishraa/leetcode/tree/master/0189-rotate-array) |
@@ -261,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/akshitamishraa/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0013-roman-to-integer](https://github.com/akshitamishraa/leetcode/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/akshitamishraa/leetcode/tree/master/0014-longest-common-prefix) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/akshitamishraa/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/akshitamishraa/leetcode/tree/master/0125-valid-palindrome) |
