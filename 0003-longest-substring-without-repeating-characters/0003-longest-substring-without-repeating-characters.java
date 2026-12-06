@@ -27,6 +27,4 @@ HashMap<Integer, Integer> map = new HashMap<>();
 
     return res;
 }
-
-
 }
