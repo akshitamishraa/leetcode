@@ -184,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/akshitamishraa/leetcode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2540-minimum-common-value](https://github.com/akshitamishraa/leetcode/tree/master/2540-minimum-common-value) |
 | [2747-count-zero-request-servers](https://github.com/akshitamishraa/leetcode/tree/master/2747-count-zero-request-servers) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/akshitamishraa/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3941-password-strength](https://github.com/akshitamishraa/leetcode/tree/master/3941-password-strength) |
 ## Math
 |  |
@@ -241,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3024-type-of-triangle](https://github.com/akshitamishraa/leetcode/tree/master/3024-type-of-triangle) |
 | [3169-count-days-without-meetings](https://github.com/akshitamishraa/leetcode/tree/master/3169-count-days-without-meetings) |
 | [3536-maximum-product-of-two-digits](https://github.com/akshitamishraa/leetcode/tree/master/3536-maximum-product-of-two-digits) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/akshitamishraa/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -296,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/akshitamishraa/leetcode/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/akshitamishraa/leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/akshitamishraa/leetcode/tree/master/2486-append-characters-to-string-to-make-subsequence) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/akshitamishraa/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/akshitamishraa/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3941-password-strength](https://github.com/akshitamishraa/leetcode/tree/master/3941-password-strength) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/akshitamishraa/leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -325,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1704-determine-if-string-halves-are-alike](https://github.com/akshitamishraa/leetcode/tree/master/1704-determine-if-string-halves-are-alike) |
 | [1748-sum-of-unique-elements](https://github.com/akshitamishraa/leetcode/tree/master/1748-sum-of-unique-elements) |
 | [2206-divide-array-into-equal-pairs](https://github.com/akshitamishraa/leetcode/tree/master/2206-divide-array-into-equal-pairs) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/akshitamishraa/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3978-unique-middle-element](https://github.com/akshitamishraa/leetcode/tree/master/3978-unique-middle-element) |
 ## Greedy
 |  |
@@ -338,6 +342,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2027-minimum-moves-to-convert-string](https://github.com/akshitamishraa/leetcode/tree/master/2027-minimum-moves-to-convert-string) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/akshitamishraa/leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/akshitamishraa/leetcode/tree/master/2486-append-characters-to-string-to-make-subsequence) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/akshitamishraa/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
